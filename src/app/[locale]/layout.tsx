@@ -72,6 +72,10 @@ export async function generateMetadata({
     },
     twitter: { card: "summary_large_image", site: TWITTER_HANDLE, creator: TWITTER_HANDLE },
     manifest: "/manifest.webmanifest",
+    /* ChatGPT Business Hub ownership check for synq.cards */
+    other: {
+      "business-profile-verification": "_1CpTLHf_hLI41DiPgGsjaT3-ydUS1qZuxE6MfePlsU",
+    },
   };
 }
 
