@@ -2253,7 +2253,7 @@
         "description": "How Synq collects, uses, and protects data for its Shopify trading card pricing app."
       },
       "title": "Privacy Policy",
-      "updated": "Last updated: November 5, 2026",
+      "updated": "Last updated: December 18, 2026",
       "intro": "Our rule is simple: collect only what Synq needs to do its job, and never sell it. Here is what that means in practice.",
       "numbered": true,
       "sections": [
@@ -2304,7 +2304,7 @@
           "id": "who-we-share-it-with",
           "title": "Who we share it with",
           "body": [
-            "Only with the providers that run parts of Synq for us, under contracts that limit them to our instructions: Render (app hosting), Supabase (database), Trigger.dev (background jobs), Cloudflare (image storage), Resend (email), PostHog (app analytics) and Google (website analytics, only if you accept cookies). On the pages that show your customers, analytics records no text, so their names and contacts never reach PostHog.",
+            "Only with the providers that run parts of Synq for us, under contracts that limit them to our instructions: Google Cloud (app hosting), Supabase (database), Trigger.dev (background jobs), Cloudflare (image storage), Resend (email), PostHog (app analytics) and Google (website analytics, only if you accept cookies). On the pages that show your customers, analytics records no text, so their names and contacts never reach PostHog.",
             "We may also disclose data when the law requires it, or to a buyer if Synq is ever sold, under this same policy."
           ]
         },
