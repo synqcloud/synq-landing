@@ -4,7 +4,7 @@ import { NextRequest, NextResponse } from "next/server";
    the sender, both through Resend's HTTP API (no SDK needed). */
 
 const RESEND_URL = "https://api.resend.com/emails";
-const FROM = process.env.CONTACT_FROM ?? "Synq <noreply@trysynq.com>";
+const FROM = process.env.CONTACT_FROM ?? "Synq <noreply@synq.cards>";
 const TO = process.env.CONTACT_TO ?? "iamtelmoo@gmail.com";
 
 const TOPICS = ["before", "app", "billing", "other"] as const;
